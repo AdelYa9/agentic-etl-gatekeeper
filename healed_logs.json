@@ -1,0 +1,15 @@
+[
+  {
+    "event_id": "evt_003",
+    "timestamp": "2026-07-21T09:15:00Z",
+    "user": {
+      "user_id": "u_881",
+      "account_age_days": 2
+    },
+    "violation": {
+      "type": "bot_network",
+      "risk_score": 0.95
+    },
+    "action_taken": "ban"
+  }
+]
